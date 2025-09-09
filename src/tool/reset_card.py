@@ -42,7 +42,7 @@ def reset_card(window, scrollable_frame, card, port="COM3"):
     """
 
     # Init the loading overlay
-    loading = LoadingOverlay(window, "Serial port connection, Loading")
+    loading = LoadingOverlay(window, Text.LANGUAGES[Text.LANGUAGE]["Port Connection Loading"])
     loading.start()
 
     # If the card is already connected, disconnect it
